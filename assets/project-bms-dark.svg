@@ -21,7 +21,7 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <rect x="29" y="194" width="7" height="2" fill="#1c2128"/>
 <rect x="38" y="194" width="7" height="2" fill="#1c2128"/>
 <path class="grow" style="animation-delay:120ms" d="M47 196V174Q47 172 49 172H52Q54 172 54 174V196Z" fill="#3987e5"/>
-<path class="grow" style="animation-delay:160ms" d="M56 196V183.6Q56 181.6 58 181.6H61Q63 181.6 63 183.6V196Z" fill="#3987e5"/>
+<path class="grow" style="animation-delay:160ms" d="M56 196V194.6Q56 192.6 58 192.6H61Q63 192.6 63 194.6V196Z" fill="#3987e5"/>
 <rect x="65" y="194" width="7" height="2" fill="#1c2128"/>
 <rect x="74" y="194" width="7" height="2" fill="#1c2128"/>
 <rect x="83" y="194" width="7" height="2" fill="#1c2128"/>
