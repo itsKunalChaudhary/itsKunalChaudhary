@@ -18,8 +18,8 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="20" y="146" font-size="12" class="m">Next.js · MongoDB · Claude, OpenAI and Gemini APIs · AWS</text>
 <line x1="20" x2="388" y1="160" y2="160" stroke="#e6e8eb"/>
 <path class="grow" style="animation-delay:0ms" d="M20 196V174Q20 172 22 172H25Q27 172 27 174V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:40ms" d="M29 196V185.8Q29 183.8 31 183.8H34Q36 183.8 36 185.8V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:80ms" d="M38 196V189.5Q38 187.5 40 187.5H43Q45 187.5 45 189.5V196Z" fill="#2a78d6"/>
+<rect x="29" y="194" width="7" height="2" fill="#eceef1"/>
+<path class="grow" style="animation-delay:80ms" d="M38 196V192.4Q38 190.4 40 190.4H43Q45 190.4 45 192.4V196Z" fill="#2a78d6"/>
 <rect x="47" y="194" width="7" height="2" fill="#eceef1"/>
 <rect x="56" y="194" width="7" height="2" fill="#eceef1"/>
 <rect x="65" y="194" width="7" height="2" fill="#eceef1"/>
