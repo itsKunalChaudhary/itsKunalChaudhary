@@ -17,20 +17,20 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="42" y="154" font-size="11" class="m" text-anchor="end">200</text>
 <line x1="50" x2="388" y1="108" y2="108" stroke="#e6e8eb"/>
 <text x="42" y="112" font-size="11" class="m" text-anchor="end">400</text>
-<path class="grow" style="animation-delay:0ms" d="M54.1 192V172.7Q54.1 168.7 58.1 168.7H70.1Q74.1 168.7 74.1 172.7V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:45ms" d="M82.3 192V171.4Q82.3 167.4 86.3 167.4H98.3Q102.3 167.4 102.3 171.4V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:90ms" d="M110.4 192V152.1Q110.4 148.1 114.4 148.1H126.4Q130.4 148.1 130.4 152.1V192Z" fill="#2a78d6"/>
-<text class="fade b" style="animation-delay:700ms" x="120.4" y="142.1" font-size="11" text-anchor="middle">209</text>
-<path class="grow" style="animation-delay:135ms" d="M138.6 192V167Q138.6 163 142.6 163H154.6Q158.6 163 158.6 167V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:180ms" d="M166.8 192V185.5Q166.8 181.5 170.8 181.5H182.8Q186.8 181.5 186.8 185.5V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:225ms" d="M194.9 192V175.8Q194.9 171.8 198.9 171.8H210.9Q214.9 171.8 214.9 175.8V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:270ms" d="M223.1 192V184.7Q223.1 180.7 227.1 180.7H239.1Q243.1 180.7 243.1 184.7V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:0ms" d="M54.1 192V175.8Q54.1 171.8 58.1 171.8H70.1Q74.1 171.8 74.1 175.8V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:45ms" d="M82.3 192V171.2Q82.3 167.2 86.3 167.2H98.3Q102.3 167.2 102.3 171.2V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:90ms" d="M110.4 192V144.3Q110.4 140.3 114.4 140.3H126.4Q130.4 140.3 130.4 144.3V192Z" fill="#2a78d6"/>
+<text class="fade b" style="animation-delay:700ms" x="120.4" y="134.3" font-size="11" text-anchor="middle">246</text>
+<path class="grow" style="animation-delay:135ms" d="M138.6 192V170.8Q138.6 166.8 142.6 166.8H154.6Q158.6 166.8 158.6 170.8V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:180ms" d="M166.8 192V186.6Q166.8 182.6 170.8 182.6H182.8Q186.8 182.6 186.8 186.6V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:225ms" d="M194.9 192V177.3Q194.9 173.3 198.9 173.3H210.9Q214.9 173.3 214.9 177.3V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:270ms" d="M223.1 192V186.1Q223.1 182.1 227.1 182.1H239.1Q243.1 182.1 243.1 186.1V192Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:315ms" d="M251.3 192V192Q251.3 190 253.3 190H269.3Q271.3 190 271.3 192V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:360ms" d="M279.4 192V188Q279.4 184 283.4 184H295.4Q299.4 184 299.4 188V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:405ms" d="M307.6 192V192Q307.6 190 309.6 190H325.6Q327.6 190 327.6 192V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:450ms" d="M335.8 192V191.6Q335.8 187.6 339.8 187.6H351.8Q355.8 187.6 355.8 191.6V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:360ms" d="M279.4 192V188.7Q279.4 184.7 283.4 184.7H295.4Q299.4 184.7 299.4 188.7V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:405ms" d="M307.6 192V192Q307.6 189.5 310.1 189.5H325.1Q327.6 189.5 327.6 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:450ms" d="M335.8 192V192Q335.8 189.3 338.5 189.3H353Q355.8 189.3 355.8 192V192Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:495ms" d="M363.9 192V192Q363.9 190 365.9 190H381.9Q383.9 190 383.9 192V192Z" fill="#2a78d6"/>
 <line x1="50" x2="388" y1="192" y2="192" stroke="#c3c9d0"/>
-<text x="50" y="210" font-size="11" class="m">17 Sep</text>
-<text x="388" y="210" font-size="11" class="m" text-anchor="end">9 Dec</text>
+<text x="50" y="210" font-size="11" class="m">18 Sep</text>
+<text x="388" y="210" font-size="11" class="m" text-anchor="end">10 Dec</text>
 </svg>
