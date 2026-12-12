@@ -25,22 +25,22 @@ I work on the principle that **software should fit the business, not the other w
 
 | Week ending | Commits |
 | --- | --- |
-| 25 Sep 2026 | 114 |
-| 2 Oct 2026 | 152 |
-| 9 Oct 2026 | 200 |
-| 16 Oct 2026 | 126 |
-| 23 Oct 2026 | 68 |
-| 30 Oct 2026 | 64 |
-| 6 Nov 2026 | 35 |
-| 13 Nov 2026 | 24 |
-| 20 Nov 2026 | 15 |
-| 27 Nov 2026 | 12 |
-| 4 Dec 2026 | 13 |
-| 11 Dec 2026 | 5 |
+| 26 Sep 2026 | 126 |
+| 3 Oct 2026 | 201 |
+| 10 Oct 2026 | 133 |
+| 17 Oct 2026 | 133 |
+| 24 Oct 2026 | 64 |
+| 31 Oct 2026 | 63 |
+| 7 Nov 2026 | 30 |
+| 14 Nov 2026 | 26 |
+| 21 Nov 2026 | 13 |
+| 28 Nov 2026 | 12 |
+| 5 Dec 2026 | 13 |
+| 12 Dec 2026 | 8 |
 
 </details>
 
-<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 11 Dec 2026.</sub>
+<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 12 Dec 2026.</sub>
 <!-- stats:end -->
 
 ## In progress
