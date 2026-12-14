@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="212" viewBox="0 0 408 212" role="img" aria-label="Field-sales CRM: 48 commits in 30 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="212" viewBox="0 0 408 212" role="img" aria-label="Field-sales CRM: 46 commits in 30 days">
 <style>
 text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328}
 .s{fill:#59636e}.m{fill:#6e7781}.b{font-weight:600}
@@ -17,18 +17,18 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="20" y="118" font-size="13" class="s">systems and WhatsApp, email and push alerts.</text>
 <text x="20" y="146" font-size="12" class="m">Next.js · TypeScript · MongoDB · TanStack Query · PWA</text>
 <line x1="20" x2="388" y1="160" y2="160" stroke="#e6e8eb"/>
-<path class="grow" style="animation-delay:0ms" d="M20 196V186.1Q20 184.1 22 184.1H25Q27 184.1 27 186.1V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:0ms" d="M20 196V186.2Q20 184.2 22 184.2H25Q27 184.2 27 186.2V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:40ms" d="M29 196V174Q29 172 31 172H34Q36 172 36 174V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:80ms" d="M38 196V183.4Q38 181.4 40 181.4H43Q45 181.4 45 183.4V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:120ms" d="M47 196V180.5Q47 178.5 49 178.5H52Q54 178.5 54 180.5V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:160ms" d="M56 196V188.5Q56 186.5 58 186.5H61Q63 186.5 63 188.5V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:200ms" d="M65 196V190.7Q65 188.7 67 188.7H70Q72 188.7 72 190.7V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:240ms" d="M74 196V194Q74 192 76 192H79Q81 192 81 194V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:280ms" d="M83 196V194.6Q83 192.6 85 192.6H88Q90 192.6 90 194.6V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:80ms" d="M38 196V186.1Q38 184.1 40 184.1H43Q45 184.1 45 186.1V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:120ms" d="M47 196V183.9Q47 181.9 49 181.9H52Q54 181.9 54 183.9V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:160ms" d="M56 196V189Q56 187 58 187H61Q63 187 63 189V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:200ms" d="M65 196V191.3Q65 189.3 67 189.3H70Q72 189.3 72 191.3V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:240ms" d="M74 196V194.6Q74 192.6 76 192.6H79Q81 192.6 81 194.6V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:280ms" d="M83 196V194.8Q83 192.8 85 192.8H88Q90 192.8 90 194.8V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:320ms" d="M92 196V195Q92 193 94 193H97Q99 193 99 195V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:360ms" d="M101 196V195Q101 193 103 193H106Q108 193 108 195V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:400ms" d="M110 196V195Q110 193 112 193H115Q117 193 117 195V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:440ms" d="M119 196V195Q119 193 121 193H124Q126 193 126 195V196Z" fill="#2a78d6"/>
-<text x="388" y="182" font-size="13" class="b" text-anchor="end">48 commits in 30 days</text>
+<text x="388" y="182" font-size="13" class="b" text-anchor="end">46 commits in 30 days</text>
 <text x="388" y="198" font-size="11" class="m" text-anchor="end">Last commit 12 Dec 2026</text>
 </svg>
