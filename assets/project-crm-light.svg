@@ -17,14 +17,14 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="20" y="118" font-size="13" class="s">systems and WhatsApp, email and push alerts.</text>
 <text x="20" y="146" font-size="12" class="m">Next.js · TypeScript · MongoDB · TanStack Query · PWA</text>
 <line x1="20" x2="388" y1="160" y2="160" stroke="#e6e8eb"/>
-<path class="grow" style="animation-delay:0ms" d="M20 196V186.2Q20 184.2 22 184.2H25Q27 184.2 27 186.2V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:0ms" d="M20 196V182.3Q20 180.3 22 180.3H25Q27 180.3 27 182.3V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:40ms" d="M29 196V174Q29 172 31 172H34Q36 172 36 174V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:80ms" d="M38 196V186.1Q38 184.1 40 184.1H43Q45 184.1 45 186.1V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:120ms" d="M47 196V183.9Q47 181.9 49 181.9H52Q54 181.9 54 183.9V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:160ms" d="M56 196V189Q56 187 58 187H61Q63 187 63 189V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:200ms" d="M65 196V191.3Q65 189.3 67 189.3H70Q72 189.3 72 191.3V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:240ms" d="M74 196V194.6Q74 192.6 76 192.6H79Q81 192.6 81 194.6V196Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:280ms" d="M83 196V194.8Q83 192.8 85 192.8H88Q90 192.8 90 194.8V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:80ms" d="M38 196V179.6Q38 177.6 40 177.6H43Q45 177.6 45 179.6V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:120ms" d="M47 196V191.3Q47 189.3 49 189.3H52Q54 189.3 54 191.3V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:160ms" d="M56 196V185.1Q56 183.1 58 183.1H61Q63 183.1 63 185.1V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:200ms" d="M65 196V190.8Q65 188.8 67 188.8H70Q72 188.8 72 190.8V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:240ms" d="M74 196V195Q74 193 76 193H79Q81 193 81 195V196Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:280ms" d="M83 196V192.9Q83 190.9 85 190.9H88Q90 190.9 90 192.9V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:320ms" d="M92 196V195Q92 193 94 193H97Q99 193 99 195V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:360ms" d="M101 196V195Q101 193 103 193H106Q108 193 108 195V196Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:400ms" d="M110 196V195Q110 193 112 193H115Q117 193 117 195V196Z" fill="#2a78d6"/>
