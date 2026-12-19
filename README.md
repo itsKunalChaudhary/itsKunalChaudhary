@@ -9,38 +9,38 @@ I work on the principle that **software should fit the business, not the other w
 ## Activity
 
 <!-- stats:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"><img src="assets/commits-light.svg" alt="34 commits in the last 30 days, shown per week for 12 weeks" width="408"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg"><img src="assets/rhythm-light.svg" alt="Active on 6 of the last 30 days. Languages: TypeScript 58%, JavaScript 41%" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"><img src="assets/commits-light.svg" alt="79 commits in the last 30 days, shown per week for 12 weeks" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg"><img src="assets/rhythm-light.svg" alt="Active on 16 of the last 30 days. Languages: TypeScript 59%, JavaScript 41%" width="408"></picture>
 
 <details>
 <summary>The same numbers as a table</summary>
 
 | Measure | Value |
 | --- | --- |
-| Commits, last 30 days | 34 |
-| Active days, last 30 days | 6 of 30 |
+| Commits, last 30 days | 79 |
+| Active days, last 30 days | 16 of 30 |
 | Projects with commits, last 30 days | 1 |
-| TypeScript share of code in active projects | 58% |
+| TypeScript share of code in active projects | 59% |
 | JavaScript share of code in active projects | 41% |
 
 | Week ending | Commits |
 | --- | --- |
-| 2 Oct 2026 | 152 |
-| 9 Oct 2026 | 200 |
-| 16 Oct 2026 | 126 |
-| 23 Oct 2026 | 68 |
-| 30 Oct 2026 | 64 |
-| 6 Nov 2026 | 35 |
-| 13 Nov 2026 | 24 |
-| 20 Nov 2026 | 15 |
-| 27 Nov 2026 | 12 |
-| 4 Dec 2026 | 13 |
-| 11 Dec 2026 | 5 |
-| 18 Dec 2026 | 4 |
+| 3 Oct 2026 | 201 |
+| 10 Oct 2026 | 133 |
+| 17 Oct 2026 | 133 |
+| 24 Oct 2026 | 64 |
+| 31 Oct 2026 | 63 |
+| 7 Nov 2026 | 30 |
+| 14 Nov 2026 | 26 |
+| 21 Nov 2026 | 16 |
+| 28 Nov 2026 | 16 |
+| 5 Dec 2026 | 14 |
+| 12 Dec 2026 | 19 |
+| 19 Dec 2026 | 28 |
 
 </details>
 
-<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 18 Dec 2026.</sub>
+<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 19 Dec 2026.</sub>
 <!-- stats:end -->
 
 ## In progress
