@@ -17,20 +17,20 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="42" y="154" font-size="11" class="m" text-anchor="end">200</text>
 <line x1="50" x2="388" y1="108" y2="108" stroke="#e6e8eb"/>
 <text x="42" y="112" font-size="11" class="m" text-anchor="end">400</text>
-<path class="grow" style="animation-delay:0ms" d="M54.1 192V148.5Q54.1 144.5 58.1 144.5H70.1Q74.1 144.5 74.1 148.5V192Z" fill="#2a78d6"/>
-<text class="fade b" style="animation-delay:700ms" x="64.1" y="138.5" font-size="11" text-anchor="middle">226</text>
-<path class="grow" style="animation-delay:45ms" d="M82.3 192V174.8Q82.3 170.8 86.3 170.8H98.3Q102.3 170.8 102.3 174.8V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:90ms" d="M110.4 192V171.6Q110.4 167.6 114.4 167.6H126.4Q130.4 167.6 130.4 171.6V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:135ms" d="M138.6 192V180.5Q138.6 176.5 142.6 176.5H154.6Q158.6 176.5 158.6 180.5V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:180ms" d="M166.8 192V184.5Q166.8 180.5 170.8 180.5H182.8Q186.8 180.5 186.8 184.5V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:225ms" d="M194.9 192V190.1Q194.9 186.1 198.9 186.1H210.9Q214.9 186.1 214.9 190.1V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:270ms" d="M223.1 192V190.5Q223.1 186.5 227.1 186.5H239.1Q243.1 186.5 243.1 190.5V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:315ms" d="M251.3 192V192Q251.3 188.6 254.6 188.6H267.9Q271.3 188.6 271.3 192V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:360ms" d="M279.4 192V192Q279.4 188.6 282.8 188.6H296.1Q299.4 188.6 299.4 192V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:405ms" d="M307.6 192V191.4Q307.6 187.4 311.6 187.4H323.6Q327.6 187.4 327.6 191.4V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:450ms" d="M335.8 192V192Q335.8 188.6 339.1 188.6H352.4Q355.8 188.6 355.8 192V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:495ms" d="M363.9 192V191.2Q363.9 187.2 367.9 187.2H379.9Q383.9 187.2 383.9 191.2V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:0ms" d="M54.1 192V147.1Q54.1 143.1 58.1 143.1H70.1Q74.1 143.1 74.1 147.1V192Z" fill="#2a78d6"/>
+<text class="fade b" style="animation-delay:700ms" x="64.1" y="137.1" font-size="11" text-anchor="middle">233</text>
+<path class="grow" style="animation-delay:45ms" d="M82.3 192V168.5Q82.3 164.5 86.3 164.5H98.3Q102.3 164.5 102.3 168.5V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:90ms" d="M110.4 192V183.2Q110.4 179.2 114.4 179.2H126.4Q130.4 179.2 130.4 183.2V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:135ms" d="M138.6 192V178.4Q138.6 174.4 142.6 174.4H154.6Q158.6 174.4 158.6 178.4V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:180ms" d="M166.8 192V183.6Q166.8 179.6 170.8 179.6H182.8Q186.8 179.6 186.8 183.6V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:225ms" d="M194.9 192V192Q194.9 188.9 198.1 188.9H211.8Q214.9 188.9 214.9 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:270ms" d="M223.1 192V189.7Q223.1 185.7 227.1 185.7H239.1Q243.1 185.7 243.1 189.7V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:315ms" d="M251.3 192V192Q251.3 189.7 253.6 189.7H268.9Q271.3 189.7 271.3 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:360ms" d="M279.4 192V189.9Q279.4 185.9 283.4 185.9H295.4Q299.4 185.9 299.4 189.9V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:405ms" d="M307.6 192V192Q307.6 189.5 310.1 189.5H325.1Q327.6 189.5 327.6 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:450ms" d="M335.8 192V192Q335.8 188.9 338.9 188.9H352.6Q355.8 188.9 355.8 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:495ms" d="M363.9 192V191.6Q363.9 187.6 367.9 187.6H379.9Q383.9 187.6 383.9 191.6V192Z" fill="#2a78d6"/>
 <line x1="50" x2="388" y1="192" y2="192" stroke="#c3c9d0"/>
-<text x="50" y="210" font-size="11" class="m">29 Sep</text>
-<text x="388" y="210" font-size="11" class="m" text-anchor="end">21 Dec</text>
+<text x="50" y="210" font-size="11" class="m">30 Sep</text>
+<text x="388" y="210" font-size="11" class="m" text-anchor="end">22 Dec</text>
 </svg>
