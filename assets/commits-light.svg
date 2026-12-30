@@ -17,20 +17,20 @@ text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Hel
 <text x="42" y="154" font-size="11" class="m" text-anchor="end">100</text>
 <line x1="50" x2="388" y1="108" y2="108" stroke="#e6e8eb"/>
 <text x="42" y="112" font-size="11" class="m" text-anchor="end">200</text>
-<path class="grow" style="animation-delay:0ms" d="M54.1 192V141Q54.1 137 58.1 137H70.1Q74.1 137 74.1 141V192Z" fill="#2a78d6"/>
-<text class="fade b" style="animation-delay:700ms" x="64.1" y="131" font-size="11" text-anchor="middle">131</text>
-<path class="grow" style="animation-delay:45ms" d="M82.3 192V170.4Q82.3 166.4 86.3 166.4H98.3Q102.3 166.4 102.3 170.4V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:90ms" d="M110.4 192V160.7Q110.4 156.7 114.4 156.7H126.4Q130.4 156.7 130.4 160.7V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:135ms" d="M138.6 192V171.2Q138.6 167.2 142.6 167.2H154.6Q158.6 167.2 158.6 171.2V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:180ms" d="M166.8 192V189.7Q166.8 185.7 170.8 185.7H182.8Q186.8 185.7 186.8 189.7V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:225ms" d="M194.9 192V183.4Q194.9 179.4 198.9 179.4H210.9Q214.9 179.4 214.9 183.4V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:270ms" d="M223.1 192V191.4Q223.1 187.4 227.1 187.4H239.1Q243.1 187.4 243.1 191.4V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:315ms" d="M251.3 192V183.8Q251.3 179.8 255.3 179.8H267.3Q271.3 179.8 271.3 183.8V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:360ms" d="M279.4 192V191Q279.4 187 283.4 187H295.4Q299.4 187 299.4 191V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:405ms" d="M307.6 192V189.7Q307.6 185.7 311.6 185.7H323.6Q327.6 185.7 327.6 189.7V192Z" fill="#2a78d6"/>
-<path class="grow" style="animation-delay:450ms" d="M335.8 192V186.8Q335.8 182.8 339.8 182.8H351.8Q355.8 182.8 355.8 186.8V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:0ms" d="M54.1 192V138Q54.1 134 58.1 134H70.1Q74.1 134 74.1 138V192Z" fill="#2a78d6"/>
+<text class="fade b" style="animation-delay:700ms" x="64.1" y="128" font-size="11" text-anchor="middle">138</text>
+<path class="grow" style="animation-delay:45ms" d="M82.3 192V175Q82.3 171 86.3 171H98.3Q102.3 171 102.3 175V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:90ms" d="M110.4 192V155.7Q110.4 151.7 114.4 151.7H126.4Q130.4 151.7 130.4 155.7V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:135ms" d="M138.6 192V173.3Q138.6 169.3 142.6 169.3H154.6Q158.6 169.3 158.6 173.3V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:180ms" d="M166.8 192V192Q166.8 188.6 170.1 188.6H183.4Q186.8 188.6 186.8 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:225ms" d="M194.9 192V180Q194.9 176 198.9 176H210.9Q214.9 176 214.9 180V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:270ms" d="M223.1 192V192Q223.1 189.1 226 189.1H240.1Q243.1 189.1 243.1 192V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:315ms" d="M251.3 192V185.5Q251.3 181.5 255.3 181.5H267.3Q271.3 181.5 271.3 185.5V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:360ms" d="M279.4 192V188.9Q279.4 184.9 283.4 184.9H295.4Q299.4 184.9 299.4 188.9V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:405ms" d="M307.6 192V191.8Q307.6 187.8 311.6 187.8H323.6Q327.6 187.8 327.6 191.8V192Z" fill="#2a78d6"/>
+<path class="grow" style="animation-delay:450ms" d="M335.8 192V186.3Q335.8 182.3 339.8 182.3H351.8Q355.8 182.3 355.8 186.3V192Z" fill="#2a78d6"/>
 <path class="grow" style="animation-delay:495ms" d="M363.9 192V192Q363.9 190 365.9 190H381.9Q383.9 190 383.9 192V192Z" fill="#2a78d6"/>
 <line x1="50" x2="388" y1="192" y2="192" stroke="#c3c9d0"/>
-<text x="50" y="210" font-size="11" class="m">7 Oct</text>
-<text x="388" y="210" font-size="11" class="m" text-anchor="end">29 Dec</text>
+<text x="50" y="210" font-size="11" class="m">8 Oct</text>
+<text x="388" y="210" font-size="11" class="m" text-anchor="end">30 Dec</text>
 </svg>
