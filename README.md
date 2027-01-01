@@ -9,38 +9,38 @@ I work on the principle that **software should fit the business, not the other w
 ## Activity
 
 <!-- stats:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"><img src="assets/commits-light.svg" alt="58 commits in the last 30 days, shown per week for 12 weeks" width="408"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg"><img src="assets/rhythm-light.svg" alt="Active on 14 of the last 30 days. Languages: TypeScript 95%, JavaScript 4%" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"><img src="assets/commits-light.svg" alt="61 commits in the last 30 days, shown per week for 12 weeks" width="408"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg"><img src="assets/rhythm-light.svg" alt="Active on 14 of the last 30 days. Languages: TypeScript 95%, JavaScript 5%" width="408"></picture>
 
 <details>
 <summary>The same numbers as a table</summary>
 
 | Measure | Value |
 | --- | --- |
-| Commits, last 30 days | 58 |
+| Commits, last 30 days | 61 |
 | Active days, last 30 days | 14 of 30 |
 | Projects with commits, last 30 days | 2 |
 | TypeScript share of code in active projects | 95% |
-| JavaScript share of code in active projects | 4% |
+| JavaScript share of code in active projects | 5% |
 
 | Week ending | Commits |
 | --- | --- |
-| 15 Oct 2026 | 120 |
-| 22 Oct 2026 | 45 |
-| 29 Oct 2026 | 89 |
-| 5 Nov 2026 | 47 |
-| 12 Nov 2026 | 4 |
-| 19 Nov 2026 | 36 |
-| 26 Nov 2026 | 15 |
-| 3 Dec 2026 | 16 |
-| 10 Dec 2026 | 17 |
-| 17 Dec 2026 | 11 |
-| 24 Dec 2026 | 23 |
-| 31 Dec 2026 | 7 |
+| 16 Oct 2026 | 126 |
+| 23 Oct 2026 | 68 |
+| 30 Oct 2026 | 64 |
+| 6 Nov 2026 | 35 |
+| 13 Nov 2026 | 24 |
+| 20 Nov 2026 | 17 |
+| 27 Nov 2026 | 16 |
+| 4 Dec 2026 | 15 |
+| 11 Dec 2026 | 16 |
+| 18 Dec 2026 | 32 |
+| 25 Dec 2026 | 2 |
+| 1 Jan 2027 | 10 |
 
 </details>
 
-<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 31 Dec 2026.</sub>
+<sub>Counted from my commits on the default branch of every repository I work in, private ones included. Updated 1 Jan 2027.</sub>
 <!-- stats:end -->
 
 ## In progress
